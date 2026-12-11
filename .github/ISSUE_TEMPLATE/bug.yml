@@ -1,7 +1,8 @@
 name: 🐛 Bug Report
 description: Report a reproducible defect or error in Cleva applications.
 title: "Bug: [Concise summary of the problem]"
-labels: ["type:bug", "status:triage"]
+labels: ["type:bug"]
+projects: ["Tuckborough/2"]
 body:
   - type: markdown
     attributes:

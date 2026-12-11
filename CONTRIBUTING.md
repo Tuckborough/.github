@@ -27,7 +27,7 @@ We distinguish work items and tasks using a structured taxonomy to keep the Kanb
 
 | Role | Focus Area | Primary Responsibilities |
 | :--- | :--- | :--- |
-| **🎨 Design** (`role:design`) | Figma & UX | Maintain master Figma frames ([Cleva — Écrans de l'app](https://www.figma.com/design/vJVrwyLcEqnQvFjYYBnznh/Cleva-%E2%80%94-%C3%89crans-de-l-app)), design tokens, light/dark modes, and mobile layouts. |
+| **🎨 Design** (`role:design`) | Prototypes & UX | Maintain the HTML prototypes in [`cleva-docs/product/prototype`](https://github.com/Tuckborough/cleva-docs/tree/main/product/prototype) (generated from `_source`), design tokens, light/dark modes, and mobile layouts. |
 | **💻 Development** (`role:dev`) | Frontend / Backend / Mobile | Implement OpenAPI contracts, UI views, data persistence, and sovereign AI endpoints. |
 | **🧪 QA & Testing** (`role:qa`) | Verification & Test Plans | Validate Gherkin acceptance criteria, execute regression testing, verify simulator/device layouts. |
 | **🔒 DevOps / SecOps** (`role:devops`) | CI/CD & Security | Maintain reusable pipelines in `cleva-devops`, Semgrep rules, secret scanning, and cloud infrastructure. |
@@ -45,17 +45,33 @@ When opening an issue, GitHub will prompt you to select the appropriate work ite
 4. **🐛 Bug Report (`type:bug`)**: Reproducible defect with environment, severity, logs, and steps to reproduce.
 5. **📋 Task / Chore (`type:task`)**: Routine maintenance, dependency bumps, or small technical tasks.
 
-### Lifecycle Stages on the Kanban Board:
+### Lifecycle on the Kanban Board
+
+A ticket's stage lives **only** in the **Status** column of the org project [Cleva](https://github.com/orgs/Tuckborough/projects/2). There are no `status:` labels: move the card instead.
+
 ```
-[status:backlog] ➔ [status:ready-for-dev] ➔ [status:in-progress] ➔ [status:in-review] ➔ [status:ready-for-qa] ➔ [status:in-qa] ➔ [status:done]
+Backlog ➔ Ready ➔ In progress ➔ In review ➔ Done
 ```
+
+- **Backlog**: everything to do some day — ideas, needs not yet specified or prioritized.
+- **Ready**: specified and prioritized, can be started now (meets the Definition of Ready below).
+- **In progress**: someone is on it (assign yourself).
+- **In review**: a pull request is waiting for review.
+- **Done**: closed or merged. Closing the issue moves it here.
+
+New issues opened from the templates are added to the project automatically. An issue opened another way must be added by hand (issue sidebar → *Projects* → *Cleva*).
+
+### Source of Truth
+
+- **Ticket lifecycle**: the project board, as above.
+- **Everything else** (product specs, decisions, data model, API contract, legal texts): [`cleva-docs`](https://github.com/Tuckborough/cleva-docs). When an issue and the docs disagree, the docs win: fix the issue, or change the docs through a pull request.
 
 ---
 
 ## 4. Definition of Ready (DoR) vs Definition of Done (DoD)
 
 ### Definition of Ready (DoR) — Before Dev Begins:
-- [ ] Figma reference link attached (desktop + mobile layouts, light + dark modes).
+- [ ] Screens described in `cleva-docs` (`product/views/`) and, when the UI changes, a prototype in `product/prototype/`.
 - [ ] Gherkin acceptance criteria defined (`Given... When... Then...`).
 - [ ] API contract or schema established (if backend integration required).
 - [ ] Domain gate impact declared (Law 25 PII or AI requirements identified).

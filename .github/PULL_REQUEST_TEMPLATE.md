@@ -10,7 +10,7 @@
 ## 👥 Role-Based Work Verification
 
 ### 🎨 Design & UI (if UI changed)
-- [ ] Matches Figma specification in [Cleva — Écrans de l'app](https://www.figma.com/design/vJVrwyLcEqnQvFjYYBnznh/Cleva-%E2%80%94-%C3%89crans-de-l-app)
+- [ ] Matches the screen spec and prototype in [cleva-docs](https://github.com/Tuckborough/cleva-docs/tree/main/product/prototype)
 - [ ] Responsive across target viewports (Desktop Web, iOS iPhone, Android)
 - [ ] Dark mode & Light mode both verified
 

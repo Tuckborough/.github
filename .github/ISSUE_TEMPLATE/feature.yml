@@ -1,7 +1,8 @@
 name: 💡 Feature / Epic
 description: Propose a major capability, strategic epic, or new product module.
 title: "Feature: [Feature Name]"
-labels: ["type:feature", "status:backlog"]
+labels: ["type:feature"]
+projects: ["Tuckborough/2"]
 body:
   - type: markdown
     attributes:
@@ -50,7 +51,7 @@ body:
       description: List planned user stories or deliverables.
       placeholder: |
         - [ ] Story 1: Database schema & API contracts
-        - [ ] Story 2: Figma component design & token export
+        - [ ] Story 2: HTML prototype in cleva-docs
         - [ ] Story 3: Web frontend implementation
         - [ ] Story 4: iOS native implementation
         - [ ] Story 5: QA end-to-end testing
