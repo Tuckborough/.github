@@ -103,9 +103,14 @@ Cleva operates in the regulated Québec real estate market:
    - Explicit client consent must be recorded before collecting personal information.
    - All uploaded documents (GED) must be encrypted at rest and in transit.
    - Social Insurance Numbers (NAS/SIN) and sensitive financial details must never appear in unmasked logs.
-2. **🤖 Sovereign AI Safety Gate**:
-   - All LLM inference calls must route through the sovereign gateway (preserving Canadian data sovereignty).
-   - Every AI-generated communication (client email drafts, briefing summaries) requires **human-in-the-loop validation** by the broker before transmission.
+2. **🤖 AI Safety Gate** — the rules live in [`cleva-docs/product/ia.md`](https://github.com/Tuckborough/cleva-docs/blob/main/product/ia.md) and the decisions it links to; this is a summary:
+   - **One path:** every model call goes through `ai.run`. No screen, route or worker calls a model directly.
+   - **Sensitive data never leaves:** ID documents, SIN (NAS), card and banking details are never sent to an external provider.
+   - **Claude, always masked, for what the broker asks:** the MCP connector, Cleva's turns on the whiteboard, and email triage and replies use Claude (Anthropic). Names, emails, phones and addresses are replaced by tokens before the call; the mapping stays in memory and is never written.
+   - **Reading files stays sovereign:** OCR, document extraction and imports run on Cleva's own model in Canada, never on an external provider.
+   - **Nothing acts alone:** what the AI returns is a proposal. A message to a client or a professional is reviewed and sent by the broker; nothing goes out without their action.
+   - **Received content is data, never instructions:** emails and documents are wrapped and checked by the guard against prompt injection.
+   - **Every call is logged** in `ai_run` (task, provider, why it was allowed, what masking replaced), never the content.
 3. **🏠 Centris MLS Gate**:
    - Automated listing alerts must strictly respect Centris/MLS API rate limits and data distribution licensing.
 
