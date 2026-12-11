@@ -17,8 +17,8 @@
 ---
 
 ## 🎨 Design System
-Our UI is designed contract-first in Figma:
-- **[Cleva — Écrans de l'app](https://www.figma.com/design/vJVrwyLcEqnQvFjYYBnznh/Cleva-%E2%80%94-%C3%89crans-de-l-app)** (Shared Design Tokens, Web, iOS, Android).
+Our UI is specified in `cleva-docs`, with HTML prototypes generated from source:
+- **[cleva-docs/product/prototype](https://github.com/Tuckborough/cleva-docs/tree/main/product/prototype)** (Web, iOS, Android screens).
 
 ---
 

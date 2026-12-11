@@ -1,7 +1,8 @@
 name: 📋 Chore / Task
 description: Maintenance tasks, dependency updates, configuration tweaks, or minor enhancements.
 title: "Task: [Task description]"
-labels: ["type:task", "status:backlog"]
+labels: ["type:task"]
+projects: ["Tuckborough/2"]
 body:
   - type: textarea
     id: task_description

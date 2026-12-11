@@ -1,7 +1,8 @@
 name: ⚙️ Enabler / Tech Spike
 description: Architectural foundations, DevOps infrastructure, technical debt, or research spikes.
 title: "Enabler: [Technical Objective]"
-labels: ["type:enabler", "status:backlog"]
+labels: ["type:enabler"]
+projects: ["Tuckborough/2"]
 body:
   - type: markdown
     attributes:

@@ -1,7 +1,8 @@
 name: 📖 User Story
-description: Define an agile user story with acceptance criteria, Figma links, and target platforms.
+description: Define an agile user story with acceptance criteria, prototype links, and target platforms.
 title: "Story: [Short descriptive title]"
-labels: ["type:user-story", "status:backlog"]
+labels: ["type:user-story"]
+projects: ["Tuckborough/2"]
 body:
   - type: markdown
     attributes:
@@ -49,11 +50,11 @@ body:
         - label: Backend API & AI Gateway (`cleva-backend`)
 
   - type: input
-    id: figma_link
+    id: prototype_link
     attributes:
-      label: Figma Frame / Screen Reference
-      description: Direct link to the corresponding frame in Figma (Cleva — Écrans de l'app).
-      placeholder: "https://www.figma.com/design/vJVrwyLcEqnQvFjYYBnznh/Cleva-%E2%80%94-%C3%89crans-de-l-app?node-id=..."
+      label: Prototype / Screen Reference
+      description: Link to the screen's spec (cleva-docs/product/views) or HTML prototype (cleva-docs/product/prototype).
+      placeholder: "https://github.com/Tuckborough/cleva-docs/blob/main/product/views/..."
 
   - type: textarea
     id: acceptance_criteria
